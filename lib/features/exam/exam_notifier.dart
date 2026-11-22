@@ -7,6 +7,7 @@ import 'package:usat_prep/content/content_repository.dart';
 import 'package:usat_prep/content/models.dart';
 import 'package:usat_prep/core/clock.dart';
 import 'package:usat_prep/core/result.dart';
+import 'package:usat_prep/core/review_prompt.dart';
 import 'package:usat_prep/core/scoring.dart';
 import 'package:usat_prep/settings/settings_repository.dart';
 
@@ -129,6 +130,7 @@ class ExamNotifier extends AsyncNotifier<ExamState> {
     await _persist(next);
     await ref.read(practiceTallyProvider.notifier).recordAll(score.topics);
     state = AsyncData(current.withAttempt(next));
+    unawaited(ref.read(reviewPrompterProvider).mockFinished());
   }
 }
 

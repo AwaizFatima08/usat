@@ -154,7 +154,7 @@ void main() {
     );
     container.invalidate(reviewProvider(id));
     await go(tester, '/results/$id');
-    await settle(tester, rounds: 10);
+    await settle(tester);
     await shot(tester, '05-results');
 
     await go(tester, '/review/$id');

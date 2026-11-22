@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:usat_prep/ads/ad_service.dart';
 import 'package:usat_prep/app.dart';
+import 'package:usat_prep/features/about/more_apps.dart';
 import 'package:usat_prep/ui/theme.dart';
 
 class AboutScreen extends ConsumerWidget {
@@ -37,6 +38,18 @@ class AboutScreen extends ConsumerWidget {
             ),
           ListTile(title: Text(l10n.terms), onTap: () => _open('$_site/terms.html')),
           ListTile(title: Text(l10n.contact)),
+          ListTile(
+            title: Text(l10n.rateApp),
+            onTap: () => _open(playLink('com.homilabs.usat_prep')),
+          ),
+          const SizedBox(height: AppSpacing.md),
+          Text(l10n.moreFromHomiLabs, style: Theme.of(context).textTheme.titleMedium),
+          for (final app in moreApps)
+            ListTile(
+              title: Text(app.name),
+              trailing: const Icon(Icons.open_in_new),
+              onTap: () => _open(playLink(app.package)),
+            ),
         ],
       ),
     );
