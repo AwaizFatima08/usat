@@ -13,16 +13,14 @@
 - `public_html/usat` is a git checkout of this repo's `deploy` branch (cloned over HTTPS; hPanel's one Git slot for homilabs.org belongs to the games site).
 - Change `website/`, commit, then `bash scripts/publish-site.sh` (pushes `deploy`, then pulls it on the server over SSH). Flush the CDN cache in hPanel if pages look stale.
 - Pages: landing, `/privacy.html`, `/terms.html`, `/app-ads.txt`.
-- After Play launch: replace "Coming soon on Google Play" with the Play link, and add the app to homilabs.org.
 
 ## AdMob (account homilabs.smc@gmail.com)
-- Created 17 Nov 2026: app "Prep Simulator for USAT", App ID `ca-app-pub-2087846699268567~8383175362`; units `usat_home_banner` (`/4904250306`) and `usat_results_interstitial` (`/5276444535`). Status: requires review until the Play listing is linked.
+- Created 17 Nov 2026: app "Prep Simulator for USAT", App ID `ca-app-pub-2087846699268567~8383175362`; units `usat_home_banner` (`/4904250306`) and `usat_results_interstitial` (`/5276444535`). Play store linked and verified; approval status Ready (checked 29 Dec 2026).
 - Privacy & messaging: European regulations message "Prep Simulator for USAT consent" published 17 Nov 2026 (Consent / Do not consent / Manage options, privacy URL https://usat.homilabs.org/privacy.html).
-- After Play launch: link the store listing to the AdMob app.
 
 ## Play Console
 - App "Prep Simulator for USAT" created 18 Nov 2026, app id 4974249587431001102 (org account 9161588402757830740). Production release 1 (1.0.0), 178 countries, full rollout, sent for review 18 Nov 2026 (managed publishing off, so it goes live on approval). Target audience 16-17 and 18+; content rating Everyone, educational. AAB dragged in by Homi (the browser tool's upload limit is 10 MB).
-- After approval: link the Play listing in AdMob, put the Play link on usat.homilabs.org, add the app to homilabs.org.
+- Approved and live on Google Play (checked 29 Dec 2026): https://play.google.com/store/apps/details?id=com.homilabs.usat_prep . The live listing title is now "USAT Prep: Mock Tests & Essays" (renamed after submission; AdMob shows the same name). Site Play button live 29 Dec 2026. Still to do: add the app to homilabs.org.
 
 | Item | Value |
 |---|---|

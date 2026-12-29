@@ -12,6 +12,7 @@ Launcher name "USAT Simulator". Built on the NTS engine (`/mnt/storage/projects/
 - Local backup: `/mnt/storage/project_backups/usat_backup` · Google Drive: Projects/usat (folder id 1JIS22UxN1Ksk_zQAz97coCtVIFJcVUjE)
 - Backups: `bash scripts/backup.sh` (all three layers)
 - Site: https://usat.homilabs.org (Hostinger `public_html/usat`, a checkout of the `deploy` branch), source in `website/`, `bash scripts/publish-site.sh`
+- Play: https://play.google.com/store/apps/details?id=com.homilabs.usat_prep (live since Dec 2026; listing title "USAT Prep: Mock Tests & Essays")
 - Research behind the pattern: `reports/USAT exam pattern 2026.md` (+ `research_notes/`), 17 Nov 2026.
 
 ## Exam format (HEC "Content Weightages for USAT", Aug 2022, re-issued Aug 2023, still cited Nov 2026)
